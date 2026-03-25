@@ -1,0 +1,35 @@
+# Build outputs
+[Bb]in/
+[Oo]bj/
+artifacts/
+TestResults/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+
+# Coverage
+coverage/
+coverage.*
+*.coverage
+*.coveragexml
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userprefs
+
+# IDE settings
+.vs/
+.idea/
+.vscode/
+*.sln.docstates
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# OS files
+.DS_Store
+Thumbs.db

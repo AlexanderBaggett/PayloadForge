@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PayloadForge/PayloadForge.csproj" />
+  <Project Path="PayloadForge.Tests/PayloadForge.Tests.csproj" />
+</Solution>
